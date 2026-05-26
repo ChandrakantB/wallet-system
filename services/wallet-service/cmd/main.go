@@ -44,6 +44,9 @@ protected.Use(middleware.AuthMiddleware())
 
 protected.GET("/profile", handler.Profile)
 
+protected.GET("/wallet/balance", handler.GetBalance)
+protected.POST("/wallet/deposit", handler.Deposit)
+
 	port := os.Getenv("PORT")
 
 	fmt.Println("Wallet service running on port", port)
